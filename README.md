@@ -113,6 +113,14 @@ Ready-to-import n8n workflow using the official Apify node (`@apify/n8n-nodes-ap
 
 In n8n: **Workflows > Import from file**, add your Apify API credential, then follow the sticky note. No keys are stored in the file.
 
+## Make scenario
+
+Make blueprint (Apify "Watch Actor Runs" > "Get Dataset Items" > Google Sheets "Add a Row"):
+
+- [app-reviews-scraper.blueprint.json](workflows/make/app-reviews-scraper.blueprint.json)
+
+In Make: create a scenario, then **... > Import Blueprint**, pick the file, connect your own Apify and Google accounts and choose the sheet. No keys are stored in the file.
+
 ## Pricing
 
 Pay per result: **$0.10 per 1,000 reviews, $0.30 per 1,000 app records**, plus a tiny start fee. No subscription; failed sources cost nothing. New Apify accounts get free monthly credit to try it.
