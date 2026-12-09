@@ -105,6 +105,14 @@ curl -X POST "https://api.apify.com/v2/acts/viable_crewel~app-reviews-scraper/ru
 }
 ```
 
+## n8n workflow
+
+Ready-to-import n8n workflow using the official Apify node (`@apify/n8n-nodes-apify`):
+
+- [Negative Google Play and App Store reviews to Slack daily](workflows/n8n/app-reviews-to-slack.json)
+
+In n8n: **Workflows > Import from file**, add your Apify API credential, then follow the sticky note. No keys are stored in the file.
+
 ## Pricing
 
 Pay per result: **$0.10 per 1,000 reviews, $0.30 per 1,000 app records**, plus a tiny start fee. No subscription; failed sources cost nothing. New Apify accounts get free monthly credit to try it.
