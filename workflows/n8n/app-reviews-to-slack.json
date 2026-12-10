@@ -42,7 +42,11 @@
         "authentication": "apifyApi",
         "resource": "Actors",
         "operation": "Run actor and get dataset",
-        "actorId": "viable_crewel~app-reviews-scraper",
+        "actorId": {
+          "__rl": true,
+          "mode": "id",
+          "value": "ny4GEAiMHtNpqHk2U"
+        },
         "actorInputMode": "json",
         "customBody": "{\n  \"mode\": \"reviews\",\n  \"apps\": [\n    \"https://play.google.com/store/apps/details?id=com.whatsapp\"\n  ],\n  \"maxReviewsPerApp\": 100,\n  \"sort\": \"newest\",\n  \"ratings\": [\n    \"1\",\n    \"2\"\n  ],\n  \"oldestReviewDate\": \"1 day\",\n  \"country\": \"us\"\n}"
       },
